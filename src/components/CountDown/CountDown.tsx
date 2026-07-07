@@ -1,7 +1,11 @@
 import useTimer from "../../hooks/useTimer";
 import styles from "./CountDown.module.css";
 
-const CountDown = ({ initialSeconds }) => {
+interface CountDownProps {
+    initialSeconds: number;
+}
+
+const CountDown = ({ initialSeconds }: CountDownProps) => {
     const { seconds, isActive, start, stop, reset } = useTimer(
         initialSeconds,
         true,
