@@ -34,7 +34,7 @@ function Main() {
                         <Link className="primary" to="/stopwatch">
                             Open Stopwatch
                         </Link>
-                        <Link className="secondary" to="/stopwatch">
+                        <Link className="secondary" to="/countdown">
                             Start Countdown
                         </Link>
                     </div>
